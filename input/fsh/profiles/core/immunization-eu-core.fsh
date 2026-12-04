@@ -35,10 +35,6 @@ Description: """This profile introduces essential constraints and extensions for
   * ^binding.additional.valueSet = "http://hl7.org/fhir/uv/ips/ValueSet/vaccines-whoatc-uv-ips"
   * ^binding.additional.documentation = "Additional conformance binding to a vaccines value set from the WHO ATC code system for use in specific jurisdictional or other contexts where use of the ATC terminology is preferred."
 
-  * ^binding.additional.purpose = #preferred
-  * ^binding.additional.valueSet = "http://terminology.ehdsi.eu/ValueSet/eHDSIVaccine"
-  * ^binding.additional.documentation = "Additional conformance binding to the cross-border vaccines value set."
-
 
 
 
@@ -69,9 +65,6 @@ Description: """This profile introduces essential constraints and extensions for
 * protocolApplied.targetDisease
 
 
-  * ^binding.additional.purpose = #preferred
-  * ^binding.additional.valueSet = "http://terminology.ehdsi.eu/ValueSet/eHDSIIllnessandDisorder"
-  * ^binding.additional.documentation = "Additional conformance binding to a diseases value set for use in specific jurisdictional or for cross-border settings."
 * protocolApplied.doseNumber ^short = "Dose Number"
 * protocolApplied.seriesDoses ^short = "Number of doses"
 
