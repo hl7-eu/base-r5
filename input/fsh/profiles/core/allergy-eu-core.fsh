@@ -39,10 +39,6 @@ Description: """This profile introduces essential constraints and extensions for
 
 
   * ^binding.additional.purpose = #preferred
-  * ^binding.additional.valueSet = $eHDSIAllergenNoDrug
-  * ^binding.additional.documentation = "Type of the substance/product for MyHealth@EU"
-
-  * ^binding.additional.purpose = #preferred
   * ^binding.additional.valueSet = "http://hl7.org/fhir/uv/ips/ValueSet/whoatc-uv-ips"
   * ^binding.additional.documentation = "Type of the substance/product, allergy or intolerance condition."
 
@@ -56,13 +52,6 @@ Description: """This profile introduces essential constraints and extensions for
 * reaction.substance from $eHDSIAllergenNoDrug (example)
 
 * reaction.manifestation from $allergy-reaction-uv-ips (preferred)
-
-
-
-  * ^binding.additional.purpose = #preferred
-  * ^binding.additional.valueSet = $eHDSIReactionAllergy
-  * ^binding.additional.documentation = "Type of reaction (MyHealth@EU)"
-
 
 * reaction.severity ^short = "Reaction severity"
 * reaction.onset ^short = "Reaction onset"
